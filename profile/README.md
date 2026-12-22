@@ -1,97 +1,44 @@
 <div align="center">
-  <img src="./logo.png" alt="NullScript Logo" width="128" height="128">
-  <h1 align="center">NullScript Lang</h1>
-  <p>
-    Crafting the Future of Programming Languages.
-  </p>
-  <p>
-    <em>Building innovative, high-performance, and community-driven programming languages for the next generation of developers.</em>
-  </p>
-  <p>
-    Hello 👋 and welcome to the official GitHub home of <strong>NullScript Lang</strong>! We are a passionate team dedicated to pushing the boundaries of language design and development.
-  </p>
+
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.png">
+    <img src="wordmark-light.png" alt="NullScript" width="300" height="64">
+  </picture>
+</h1>
+
+**JavaScript's closest cousin.**<br>
+A parody language you can already read, with a fast, real compiler written in Rust.
+
+[Documentation](https://nullscript.js.org) · [Playground](https://nullscript.js.org/playground) · [npm](https://www.npmjs.com/package/nullscript) · [VS Code extension](https://marketplace.visualstudio.com/items?itemName=nullscript-lang.nullscript-intelligence)
+
 </div>
 
----
+```js
+asyncly func loadUser(id) {
+  trythis {
+    constant response = awaiting fetch(`/api/users/${id}`);
+    return awaiting response.json();
+  } catchit (error) {
+    terminal.error(error.message);
+  }
+}
+```
 
-## ✨ About NullScript Lang
+If you can read JavaScript, you can read this. The compiler turns it into plain JavaScript that runs in Node.js or a browser, and every npm package works.
 
-At **NullScript Lang**, our mission is to empower developers with elegant, efficient, and expressive tools. We believe that the right language can transform how we build software, making complex tasks simpler and unleashing new possibilities.
+## Projects
 
-Our core values drive everything we do:
-*   **Innovation**: Continuously exploring new paradigms and optimizing for performance and developer experience.
-*   **Openness**: Fostering a transparent and collaborative environment where every contribution is valued.
-*   **Quality**: Committing to robust, well-tested, and reliable language implementations.
-*   **Community**: Building a vibrant and supportive ecosystem for users and contributors alike.
+| Project | What it is |
+| --- | --- |
+| [nullscript](https://github.com/nullscript-lang/nullscript) | The language: a compiler and command line tool written in Rust |
+| [nullscript-intelligence](https://github.com/nullscript-lang/nullscript-intelligence) | The VS Code extension |
+| [docs](https://github.com/nullscript-lang/docs) | The website, with guides, a keyword reference, and the playground |
 
-Our primary goal is to develop the `nullscript` language into a powerful and widely adopted tool, providing a solid foundation for future projects and contributions to the open-source world.
+## Take part
 
-## 🛠️ Our Technologies & Expertise
+Everything here is open source under the MIT license, and contributions of any size are welcome.
 
-We specialize in low-level systems programming and language design, leveraging cutting-edge technologies to build highly performant and reliable software.
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=white" alt="Rust Badge">
-</p>
-
-### Tools & Ecosystem
-<p>
-  <img src="https://img.shields.io/badge/Cargo-black?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo Badge">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Badge">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge">
-</p>
-
-## 🚀 Featured Project
-
-We are currently focused on our flagship project:
-
-### 🌐 nullscript
-
-![GitHub Repo stars](https://img.shields.io/github/stars/nullscript-lang/nullscript?style=social)
-![GitHub forks](https://img.shields.io/github/forks/nullscript-lang/nullscript?style=social)
-
-Our groundbreaking new programming language. `nullscript` is designed with a focus on [**_Insert a brief, compelling description here_** - e.g., "unparalleled performance", "simple syntax", "memory safety", "concurrency out-of-the-box", "domain-specific applications"]. We aim to provide a modern, efficient, and enjoyable development experience for systems-level programming and beyond.
-
-**Tech Stack**: Rust
-
-**Explore the Project**:
-*   [NullScript](https://github.com/nullscript-lang/nullscript)
-
-*More projects coming soon! Stay tuned!*
-
-## 🤝 Join Our Community & Contribute
-
-We are an open-source organization, and we welcome developers of all skill levels to join us. Whether you're a seasoned language designer, a Rust enthusiast, or new to open source, there's a place for you in the NullScript Lang community!
-
-### How to Get Involved:
-
-1.  **Explore our Repositories**: Dive into `nullscript` and our other projects. Check out the issues for tasks suitable for beginners (`good first issue`) or more advanced challenges.
-2.  **Report Bugs & Suggest Features**: Your feedback is invaluable! Open an issue on our repositories if you find a bug or have an idea for an improvement.
-3.  **Contribute Code**: Submit pull requests with bug fixes, new features, or documentation improvements. We're happy to guide you through the process.
-4.  **Join Discussions**: Participate in discussions, answer questions, and help others in the community.
-5.  **Spread the Word**: Share our projects with your network and help us reach more developers!
-
-### Contact & Social
-
-While we currently don't have dedicated social media channels, we encourage you to:
-
-*   **Star our Repositories**: Show your support by starring our projects!
-*   **Watch our Repositories**: Stay updated on our latest development.
-*   **Open an Issue**: For direct communication regarding projects or ideas, open an issue on the relevant repository.
-
-*Stay tuned for our upcoming community channels (Discord, Twitter, etc.)!*
-
----
-
-<div align="center">
-  <p>
-    Thanks for visiting <strong>NullScript Lang</strong>! We're excited about the future of programming languages and invite you to be a part of it.
-  </p>
-  <p>
-    <small>Member Since: August 11, 2025</small> | <small>Always open to new ideas and contributions!</small>
-  </p>
-</div>
-
----
-<!-- Note to maintainers: Please replace `assets/logo_light.svg` and `assets/logo_dark.svg` with your actual organization logo paths. -->
+- **Found a bug or have an idea?** [Open an issue](https://github.com/nullscript-lang/nullscript/issues)
+- **Want to write code?** Start with the [contributing guide](https://github.com/nullscript-lang/nullscript/blob/main/CONTRIBUTING.md)
+- **Better with words?** The [docs](https://github.com/nullscript-lang/docs) are plain Markdown files
